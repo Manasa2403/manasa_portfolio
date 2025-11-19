@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="menu-toggle" id="mobile-menu">&#9776;</div>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h1>Hello, I'm <span>Your Name</span></h1>
+            <p>A passionate Web Developer building beautiful and functional websites.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+
+        <!-- Hero Image Placeholder -->
+        <div class="home-image">
+            <img src="https://image.shutterstock.com/image-photo/mountain-valley-during-sunrise-natural-260nw-2371133881.jpg" alt="My Photo" />
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+
+        <div class="about-container">
+            <!-- About Image -->
+            <div class="about-img">
+                <img src="images/about.jpg" alt="About Image" />
+            </div>
+
+            <div class="about-text">
+                <p>
+                    I am a creative and detail-oriented developer with a strong passion for 
+                    building modern, responsive, and user-friendly websites. My goal is to 
+                    create impactful digital experiences.
+                </p>
+                <a href="#" class="btn">Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">JavaScript</div>
+            <div class="skill-box">React</div>
+            <div class="skill-box">Python</div>
+            <div class="skill-box">Java</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+
+        <div class="projects-container">
+
+            <!-- Project Card 1 -->
+            <div class="project-card">
+                <img src="images/project1.jpg" alt="Project 1" class="project-img" />
+                <h3>Project Title 1</h3>
+                <p>Short description about the project and the technologies used.</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="project-card">
+                <img src="images/project2.jpg" alt="Project 2" class="project-img" />
+                <h3>Project Title 2</h3>
+                <p>Short description about the project and the technologies used.</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="project-card">
+                <img src="images/project3.jpg" alt="Project 3" class="project-img" />
+                <h3>Project Title 3</h3>
+                <p>Short description about the project and the technologies used.</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Your Name | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
